@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Thank you · PinchDrop Pro</title>
+<link rel="icon" href="icon.png" />
+<meta name="robots" content="noindex" />
+<meta name="referrer" content="no-referrer" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+<link rel="stylesheet" href="site.css?v=4" />
+<style>
+  body { min-height: 100vh; display: grid; place-items: center; padding: 40px 18px; background: radial-gradient(ellipse 60% 50% at 50% 20%, rgba(255, 197, 61, 0.16), transparent 70%), var(--night); }
+  .ty { width: min(620px, 100%); text-align: center; }
+  .ty h1 { margin: 10px 0 6px; font-size: clamp(32px, 6vw, 52px); letter-spacing: -0.04em; line-height: 1.05; }
+  .ty > p { color: var(--mist); margin: 0 0 26px; }
+  .pass { text-align: left; margin: 0 auto; }
+  .keybox { margin: 10px 0 4px; padding: 14px; border-radius: 14px; background: rgba(246, 241, 231, 0.07); font-family: Mono, Consolas, monospace; font-size: 14.5px; word-break: break-all; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+  .row .btn { flex: 1 1 200px; }
+  .steps { text-align: left; color: var(--mist); margin: 26px auto 0; max-width: 520px; line-height: 1.8; }
+  .steps b { color: var(--snow); }
+  .note { font-size: 13px; color: #B9AE99; margin: 12px 0 0; }
+</style>
+</head>
+<body>
+<main class="ty">
+  <svg viewBox="48 48 928 928" width="64" height="64" aria-hidden="true"><rect x="48" y="48" width="928" height="928" rx="236" fill="#0A66F0"/><g fill="none" stroke="#fff" stroke-width="88" stroke-linecap="round"><path d="M300 196 C 330 300 390 372 466 404"/><path d="M724 196 C 694 300 634 372 558 404"/></g><path d="M512 486 C 512 486 382 630 382 724 A 130 130 0 0 0 642 724 C 642 630 512 486 512 486 Z" fill="#FFC53D"/></svg>
+  <h1>Welcome to <span class="accent">Pro.</span></h1>
+  <p>Thank you for supporting PinchDrop.</p>
+
+  <article class="pass pass-dark" id="has-key" hidden>
+    <div class="p-main">
+      <div class="p-top"><span><i></i>Pro pass</span><span>Your licence key</span></div>
+      <div class="keybox" id="key"></div>
+      <div class="row">
+        <a class="btn btn-amber" id="open" href="#">Open in PinchDrop</a>
+        <button class="btn btn-ghost" id="copy" type="button">Copy key</button>
+      </div>
+      <p class="note">“Open in PinchDrop” fills the key in on this PC; press <b>Activate</b> there. If nothing opens, install PinchDrop first or copy the key.</p>
+    </div>
+  </article>
+  <p id="no-key" hidden>Your licence key is on its way to your email. It usually arrives within a minute (check spam too).</p>
+
+  <ol class="steps">
+    <li>Open PinchDrop on your PC → <b>Pro</b> (in the sidebar).</li>
+    <li>Paste the key and press <b>Activate</b>.</li>
+    <li>Done: every Pro feature is on. The key works on 2 PCs.</li>
+  </ol>
+  <p class="fine">We also emailed you the key. Keep that email. · <a href="./">Back to PinchDrop</a></p>
+</main>
+<script src="thanks.js?v=4"></script>
+</body>
+</html>
